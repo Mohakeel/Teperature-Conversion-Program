@@ -1,0 +1,49 @@
+body{
+    background-color: hsl(0, 0%, 47%);
+    font-family: arial, sans-serif;
+    color: aliceblue;
+    
+}
+
+div{
+    background-color: hsl(204, 60%, 52%);
+    text-align: center;
+    max-width: 350px;
+    margin: auto;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px hsl(195, 100%, 98%);
+}
+
+h1 {
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+#textbox {
+    padding: 5px;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 10px ;
+    font-size: 20px;
+}
+
+#subbtn{
+    margin-top: 10px; 
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+#subbtn:hover{
+    box-shadow: 3px 3px 10px hsl(195, 100%, 98%);
+    color: hsl(204, 60%, 52%);
+    font-weight: bold;
+}
+
+#result{
+    font-weight: bold;
+}
